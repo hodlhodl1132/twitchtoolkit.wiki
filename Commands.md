@@ -8,6 +8,10 @@ You can change any of the viewer commands but you cannot change admin commands, 
 
 Commands
 
+
+***
+
+
 ### Admin Commands
 
 **!addtoolkitmod - Syntax: !addmod @username - give viewer access to mod commands below**
@@ -15,6 +19,9 @@ Commands
 **!removetoolkitmod - Syntax: !removemod @username - take viewer access to mod commands below**
 
 **!resetviewers - resets all viewers data back to default, must confirm twice**
+
+
+***
 
 
 ### Mod Commands
@@ -36,6 +43,9 @@ _Moderators cannot give coins to themselves_
 **!togglestore - toggle ability for users to purchase items/events**
 
 **!togglecoins - toggle ability for users to earn coins while viewing**
+
+
+***
 
 
 ### User Commands
