@@ -1,5 +1,3 @@
-# Coins
-
 Coins are the currency that can be spent by viewers. Typically, a viewer will earn a set amount of coins every **_x_** minutes.
 
 In these settings you can change the following:
