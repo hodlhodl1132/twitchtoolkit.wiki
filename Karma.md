@@ -1,7 +1,7 @@
 Note from HodlHodl: There is a lot of information about karma. It is a work in progress and by no means perfect. If you would like to take a crack at developing a better formula please join my discord and help me with it. **Changes may still happen to how karma is calculated in the future**.
 
 ## What is Karma?
-Karma is the percentage of coins you get from the base "How many coins given to viewers per interval"?. Meaning if your karma level is %120 and the coin rate is 10, you would earn 12 coins. Likewise, if your karma was 50% and the coin rate is 10, you would earn 5 coins.
+Karma is the percentage of coins you get from the base "How many coins given to viewers per interval?" in your [Coins Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Coins). Meaning if your karma level is %120 and the coin rate is 10, you would earn 12 coins. Likewise, if your karma was 50% and the coin rate is 10, you would earn 5 coins.
 
 This is intended to prevent viewers from only ever purchasing negative events. Purchasing a good event will raise your karma, neutral slightly raises, and bad/doom will lower your karma. The amount of karma taken/given is directly related to the amount of coins spent.
 
