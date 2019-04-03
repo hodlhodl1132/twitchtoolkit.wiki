@@ -25,7 +25,7 @@ The simple answer is that changing when the raiders are generated is changing qu
 ## Make event votes to happen on a timed schedule
 This changes the storyteller from a "is it time for an event random chance" to "has it been a certain amount of time since last event". So this will not make it so you get votes every **5 minutes** for example. It'll be closer to 5 minutes plus a storyteller tick. A storyteller tick is a rare tick that happens only so often in your game. This setting is recommended if you feel things are happening to fast you can set a slower pace.
 
-## Sent vote options to chat
+## Send vote options to chat
 This setting turned on will output a message showing your viewers each of the different options they can vote on.
 
 ## Show voting window for new votes
