@@ -20,3 +20,13 @@ When purchasing an item/event, any message included after the command is include
 Events have cooldowns to prevent absolute insanity (of course this can be turned off) and uses the games brain to decide if certain things can happen.
 
 Items are generated from your custom game, so if you have mods with tradeable items, those items will be available in your purchase list.
+
+## Public pricing lists
+https://twitchtoolkit.github.io/item-list/
+http://bit.ly/toolkitdeutschliste
+
+## Steam Workshop
+https://steamcommunity.com/sharedfiles/filedetails/?id=1669459797
+
+## Patreon
+Support me on [Patreon](https://www.patreon.com/hodlmods)
