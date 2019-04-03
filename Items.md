@@ -1,0 +1,2 @@
+Items are the items in-game that viewers can purchase. The mod attempts to pull every **tradeable or earnable as quest reward** item into a list. The base cost of the item is calculated based on the baseMarketValue of the item. The search bar at the top allows you to find items quickly without scrolling. You can also use the "Reset to Default" button to get the price values re-calculated. This will also re-enable all items.
+
