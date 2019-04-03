@@ -1,4 +1,3 @@
-# Events
 Events are the incidents that happen in game such as Raids, Diseases, and Trader Arrivals to name just a few. At the top of the settings you will find a search bar to quickly find what you are looking for without scrolling. You can also use the price multipliers at the top to quickly raise the prices of all events at once. The "Reset to Default" button will reset all events to their default values that come with the modpack.
 
 ## Event Karma Type
