@@ -1,4 +1,3 @@
-# Chat Settings
 This is where you will configure your connection to Twitch's chatrooms. This can be a little buggy and if you get the settings wrong, it is possible to crash your entire game. Make sure to follow the directions below carefully.
 
 ## Twitch Channel
