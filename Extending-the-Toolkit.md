@@ -39,9 +39,9 @@ You can turn anything into a purchasable event. First create an IncidentHelper
             return true;
         }
 
-        public override void TryExecute(string quote)
+        public override void TryExecute()
         {
-            var incident = new IncidentWorker_CallForAid(quote);
+            var incident = new IncidentWorker_CallForAid();
             
             FactionManager manager = Find.FactionManager;
 
