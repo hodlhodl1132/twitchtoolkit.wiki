@@ -12,9 +12,13 @@
 
 # Join the colony
 
-**!buyticket** - join the name queue and enter for chance to win a colonist
+**!buy ticket** - join the name queue and enter for chance to win a colonist
 
 **!buy pawn** - buy a pawn for yourself
+
+
+***
+
 
 **!mypawnskills** - check your pawns skills
 
