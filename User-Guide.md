@@ -10,6 +10,20 @@
 
 **!buy beer 6** - buy 6 beers
 
+# Join the colony
+
+**!buyticket** - join the name queue and enter for chance to win a colonist
+
+**!buy pawn** - buy a pawn for yourself
+
+**!mypawnskills** - check your pawns skills
+
+**!mypawnstory** - learn more about your pawn
+
+**!changepawnname robert** - request to change your name to robert
+
+**!buy gambleskill medical 1500** - spend 1500 points on your medical skill
+
 # Lookup an item name
 
 **!lookup item medicine** - searches item databased for "medicine"
