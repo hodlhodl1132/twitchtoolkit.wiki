@@ -16,6 +16,7 @@
 
 **!buy pawn** - buy a pawn for yourself
 
+**!gambleskill medical 1500** - spend 1500 points on your medical skill
 
 ***
 
@@ -25,8 +26,6 @@
 **!mypawnstory** - learn more about your pawn
 
 **!changepawnname robert** - request to change your name to robert
-
-**!buy gambleskill medical 1500** - spend 1500 points on your medical skill
 
 # Lookup an item name
 
