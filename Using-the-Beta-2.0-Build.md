@@ -3,7 +3,7 @@
 # Method 1
 Overwrite your steam download of the mod with the beta version.
 
-Download the latest beta release [2.0.10.22](https://github.com/hodldeeznuts/twitchtookit/releases/download/2.0.10.22/TwitchToolkit.Betav2.0.10.22.zip) and extract the folder.
+Download the latest beta release [2.0.10.28](https://github.com/hodldeeznuts/twitchtookit/releases/download/2.0.10.28/TwitchToolkit.Betav.2.0.10.28.zip) and extract the folder.
 
 Navigate to your Rimworld folder for Steam mods and find the folder with the ID 1669459797. This might look like
 
@@ -14,7 +14,7 @@ Delete all files in this folder and drag the new freshly extracted files here.
 # Method 2
 Add Beta 2.0 as a new Mod
 
-Download the latest beta release [2.0.10.22](https://github.com/hodldeeznuts/twitchtookit/releases/download/2.0.10.22/TwitchToolkit.Betav2.0.10.22.zip) and extract the folder.
+Download the latest beta release [2.0.10.28](https://github.com/hodldeeznuts/twitchtookit/releases/download/2.0.10.28/TwitchToolkit.Betav.2.0.10.28.zip) and extract the folder.
 
 Navigate to your Rimworld folder for Mods not downloaded from Steam. This might look like
 
