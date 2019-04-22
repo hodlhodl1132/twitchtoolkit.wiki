@@ -25,6 +25,9 @@ You can also test incidents easily with a command like this
        var incident = new IncidentWorker_BloodBowl();
        Ticker.Incidents.Enqueue(incident);
     }
+
+You can look at [Toolkit - Lootboxes](https://github.com/hodldeeznuts/Toolkit---DailyLootboxes) as an example.
+
 # Getting Data from Toolkit
 You can quickly call the static class that comes with toolkit to find the instance of the mod.
 
