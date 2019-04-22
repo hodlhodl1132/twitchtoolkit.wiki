@@ -139,7 +139,7 @@ As you can see this abstract class gives you lots of control on how events work,
         <variables>1</variables>
     </TwitchToolkit.Incidents.StoreIncidentVariables>
 
-You may want to let the player change a variable withing your event. There is a very specific way of registering your own setting. Say you wanted to add a float variable for how much XP is rewarded. You would first define the Keys in order from Strings - > Floats. Then define the default values.
+You may want to let the player change a variable within your event. There is a very specific way of registering your own setting. Say you wanted to add a float variable for how much XP is rewarded. You would first define the Keys in order from Strings - > Floats. Then define the default values.
 
     <TwitchToolkit.Incidents.StoreIncidentVariables>
         ...
@@ -171,3 +171,5 @@ You could then load those variables within your helper
 
     CustomSettings.LookupStringSetting("Namespace.IncidentName.CustomString")
     CustomSettings.LookupFloatSetting("Namespace.IncidentName.XPMultiplier")
+
+If you have more complexity or lots of settings, consider creating a separate mod settings page instead.
