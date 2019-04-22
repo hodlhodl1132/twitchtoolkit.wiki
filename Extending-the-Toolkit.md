@@ -8,6 +8,8 @@ To create custom commands you can create your own GameComponent that extends Twi
 
     {
 
+      public CommandParser(Game game) {}
+
       public override void ParseCommand(IRCMessage msg)
 
       {
