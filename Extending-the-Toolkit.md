@@ -34,6 +34,7 @@ You can look at [Toolkit - Lootboxes](https://github.com/hodldeeznuts/Toolkit---
 You can quickly call the static class that comes with toolkit to find the instance of the mod.
 
 # Making Incidents Purchaseable
+You can look at [Toolkit - RH Factions](https://github.com/hodldeeznuts/Toolkit---RH-Factions) as an example.
 
 You can turn anything into a purchasable event. First create an IncidentHelper
 
@@ -62,7 +63,7 @@ You can turn anything into a purchasable event. First create an IncidentHelper
 and then define a Def
 
     <Defs>
-      <TwitchToolkit.Incidents.StoreIncident>
+      <TwitchToolkit.Incidents.StoreIncidentSimple>
         <defName>MilitaryAid</defName>
         <label>military aid</label>
         <abbreviation>militaryaid</abbreviation>
@@ -70,7 +71,7 @@ and then define a Def
         <eventCap>2</eventCap>
         <incidentHelper>TwitchToolkit.Store.CallForAid</incidentHelper>
         <karmaType>Good</karmaType>
-      </TwitchToolkit.Incidents.StoreIncident>
+      </TwitchToolkit.Incidents.StoreIncidentSimple>
     </Defs>
 
 ## Using Extra Variables
