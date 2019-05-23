@@ -33,6 +33,8 @@ Next, make sure you are on the latest beta update available through steam.
 
 Check your error log for errors from other mods.
 
+If it is not a common fix, check the [Issues](https://github.com/hodldeeznuts/twitchtoolkit/issues) page. If it is not there either, submit a [bug report](https://github.com/hodldeeznuts/twitchtoolkit/issues/new/choose).
+
 # No Connection
 You can check whether you are connected to the Twitch Server by going into Twitch Toolkit Settings. In Chat section, scroll to the bottom and look for a small _Connected_ label.
 
