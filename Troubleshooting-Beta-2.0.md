@@ -24,7 +24,7 @@ You can learn how to create your own price sheet hosted on github at by watching
 If you have no items or events in your lists, make sure to do a reset to default.
 
 # Separate Chat Room Not Working
-Make sure you follow the instructions for separate chat room in [Chat Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Chat-Settings).
+Make sure you follow the instructions for separate chat room in [Chat Settings](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Chat-Settings#use-separate-chatroom).
 
 # Disconnects Randomly
 First make sure under integrations, You do not have streamlabs integration accidentally on.
