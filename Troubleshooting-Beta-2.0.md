@@ -19,6 +19,8 @@ Try a command like !modinfo, do you get a response? If not you need to go to Con
 # My Store List isn't Updating / No items or Events
 As of Beta 2.0, your list of events and items are automatically updated the first time you open the edit menu for these. The two files can be founded by going to your main game options (press escape) and pressing open save data folder. All Twitch Toolkit files are stored in it's folder. Within the folder there are two files with your store info, StoreItems.json & StoreIncidents.Json. These replace files from earlier versions, you may delete any unused files.
 
+You can learn how to create your own price sheet hosted on github at by watching this [Tutorial Video](https://www.youtube.com/watch?v=Ih59NDQPNlU&feature=youtu.be). Then you can check out the [Store](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Store#link-to-custom-pricing-sheet) page for how to link it to your chat command.
+
 If you have no items or events in your lists, make sure to do a reset to default.
 
 # Separate Chat Room Not Working
