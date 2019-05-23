@@ -1,4 +1,4 @@
-Welcome to the twitchtookit wiki!
+Welcome to the twitchtookit wiki! This is now created purely for the BETA toolkit.
 
 ## Main Features
 
@@ -6,10 +6,7 @@ TwitchToolkit adds to big features including the storytelling voting and coin st
 
 ## Storyteller Voting
 
-TwitchToolkit adds 3 new vanilla-like storytellers into the game. The Uristbot(cassy), Spartanbot(phoebe), and Hodlbot(randy) all use similar storyteller patterns to the base game. The difference is instead of coming up with only one possible outcome they come up with more depending on how many vote options you have max. This is not based on a real world timer but uses in game time to decide when incidents should occur.
-
-New votes will show up on screen with a timer while the current results update in real time. You can drag the vote box to your preferred position.
-
+Choose from a set of Storyteller Packs to create a unique voting experience. These packs choose things to happen in game in unique ways. They also each have settings to toy with to make it to your liking.
 
 ## Coin Store
 
