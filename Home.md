@@ -5,6 +5,9 @@ Make sure you are on the latest version of [Toolkit BETA](https://steamcommunity
 
 Once you have installed the new version of the mod, you will need to immediately setup your [Chat Settings](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Chat-Settings).
 
+# Troubleshooting / Common Issues
+Before asking in the discord channel, please check the [Troubleshooting Page](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Troubleshooting-Beta-2.0) for common issues/fixes.
+
 ## Main Features
 
 TwitchToolkit adds to big features including the storytelling voting and coin store, both work standalone of each other.
