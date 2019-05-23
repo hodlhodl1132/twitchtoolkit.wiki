@@ -1,5 +1,10 @@
 Welcome to the twitchtookit wiki! This is now created purely for the BETA toolkit.
 
+# Setup
+Make sure you are on the latest version of [Toolkit BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=1718525787), which is only available on Steam.
+
+Once you have installed the new version of the mod, you will need to immediately setup your [Chat Settings](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Chat-Settings).
+
 ## Main Features
 
 TwitchToolkit adds to big features including the storytelling voting and coin store, both work standalone of each other.
