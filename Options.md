@@ -1,3 +1,6 @@
+**Section under construction, "Options" have been depcreated. explanations will be moved to their proper sections**
+
+
 ## Whispers
 With the whisper settings you can make it so viewers can whisper their commands or votes to the Username you put in your [Chat Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Chat-Settings). You can also require viewers to whisper their commands but this is not recommended over the separate chatroom option you can also setup in [Chat Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Chat-Settings).
 
