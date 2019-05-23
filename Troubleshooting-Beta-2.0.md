@@ -11,6 +11,8 @@ Sometimes events don't happen due to an unforeseen problem. Please try to gather
 
 If you have just started a new game you may need to wait up to 20 ingame days to receive your first vote. Currently Tory Talker and Hodlbot are the fastest starting storytellers.
 
+**Since the old storytellers will be going away in their current form, please read up on [Storyteller Packs](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Storytellers#storyteller-packs).**
+
 **Are normal commands working?**
 Try a command like !modinfo, do you get a response? If not you need to go to Connection section below.
 
