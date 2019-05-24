@@ -13,3 +13,6 @@ This setting is to prevent viewers from spamming buy events such as "!buyevent g
 
 ## Are viewers able to gift each other coins?
 This setting is off by default because it is exploitable. Turning this on makes it so you can gift coins to other viewers. The reason this can be a bad thing is you have lots of chat going on and cannot focus on the gifting occurring, you may miss some viewers using alt accounts to earn more coins. It is highly recommend to be wary of viewers who only ever gift coins.
+
+## Only reward viewers who participate in chat?
+If you turn this feature on, it will require everyone to send a message in chat to receive coins. This can be through voting, commands, or just a simple "hello". You are able to set how many minutes from being inactive until they will get 50% coins. There is also a minute setting for how long until they get no coins at all.
