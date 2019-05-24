@@ -1,7 +1,7 @@
-This is where you will configure your connection to Twitch's chatrooms. This can be a little buggy and if you get the settings wrong, it is possible to crash your entire game. Make sure to follow the directions below carefully.
+This is where you will configure your connection to Twitch's chatrooms. Make sure to follow the directions below carefully.
 
 ## Twitch Channel
-This is going to be the username of your main twitch streaming account. So if you stream is at twitch.tv/bobbystreamer, then you are going to put in "bobbystreamer" for your Twitch Channel. Do not include "twitch.tv" or any other form than just your twitch username.
+Copy and paste the link to your Twitch channel here.
 
 ## Twitch Username
 This is different from your channel in case you want to use a separate account. So you your twitch handle which is "bobbystreamer" and then you might have a second account called "bobbystreamer_bot". This is highly recommended since it will keep your mentions and whispers clear. Also, if you do accidentally release your Oauth key to your stream it wouldn't be your twitch account being compromised.
