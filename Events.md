@@ -1,13 +1,28 @@
-Events are the incidents that happen in game such as Raids, Diseases, and Trader Arrivals to name just a few. At the top of the settings you will find a search bar to quickly find what you are looking for without scrolling. You can also use the price multipliers at the top to quickly raise the prices of all events at once. The "Reset to Default" button will reset all events to their default values that come with the modpack.
+Events are the incidents that happen in game such as Raids, Diseases, and Trader Arrivals to name just a few. To view the list of events you can click on your bottom window, the toolkit button. In this small popup window, there is a button to open the events list. You can also get to this list under the toolkit settings -> store.
 
-## Event Karma Type
-The first setting for every event is a slider which changes the karma type from Bad -> Good -> Neutral -> Doom. These change the type of karma value you will get for purchasing that event. You should check out the Karma wiki page for more information.
+When this new window pops up you will have a search bar and a list of events to scroll through. The reset all incidents button at the top deletes your settings and goes back to default.
 
-## Event Cap
-This "Cap:" setting is the maximum amount of times you can fire this event off withing your cooldown period if you have this setup. You should check out the Cooldowns wiki page for more information.
+## Purchase Code
+The code the viewer must type after "!buy ___" to purchase that event. Having two of the same purchase code will prevent one of the events from working.
 
-## Event Price
-The price increaser's allow you to quickly raise how many coins it will cost a viewer to purchase each event. You can also type in a custom price.
+## Cost
+The base price it costs to purchase an event.
 
-## Disable & Reset
-You can make it so the event is not purchasable with the "Disable" button. **This does not make the event disabled in normal storytelling or votes**.
+## Max times per cooldown day period
+If you have your cooldown settings turned on by individual events, this will set how many times that can happen within your cooldown period. For more information on how cooldowns work, visit the [Cooldowns](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Cooldowns) page.
+
+## Maximum coin wager (only some)
+Some events will allow you to wager coins, in which case their will be a max wager. This max wager can also be used to proportionally raise the cost of the highest roll per event. For example, spending 10k coins on the default raid settings almost guarantees a full sized raid. If you raise the maximum wager to 50k coins, a 10k coin raid would be quite small.
+
+## Karma Type
+Decides whether the user will get good, neutral, bad, or doom karma. For more information on how karma works, visit the [Karma](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Karma) page.
+
+## Disable
+Disabling the event prevents viewers from purchasing it.
+
+## Extra Settings (only some)
+Some events have some extra variables that you can change. The settings button will open a new window to edit that event.
+
+## Reset
+Reset the event to it's default settings.
+
