@@ -10,7 +10,7 @@ Before asking in the discord channel, please check the [Troubleshooting Page](ht
 
 ## Main Features
 
-TwitchToolkit adds to big features including the storytelling voting and coin store, both work standalone of each other.
+TwitchToolkit adds two big features including the storytelling voting and coin store, both work standalone of each other.
 
 ## Storyteller Voting
 
