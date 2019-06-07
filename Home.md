@@ -1,5 +1,8 @@
 Welcome to the twitchtookit wiki! This is now created purely for the BETA toolkit.
 
+# Discord
+Join our discord server [Discord](https://discord.gg/qrtg224).
+
 # Setup
 Make sure you are on the latest version of [Toolkit BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=1718525787), which is only available on Steam.
 
