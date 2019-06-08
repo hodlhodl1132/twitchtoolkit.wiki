@@ -1,3 +1,13 @@
+## Coin Store
+
+TwitchToolkit adds the coin store which it is notorious for. Your viewers will earn coins per minute based on your settings. These coins can be spent on storytelling events and different tradeable ingame items. Events will happen immediately and items will come from cargo pods dropped near your base.
+
+When purchasing an item/event, any message included after the command is included in the letter notification in game. See screenshots
+
+Events have cooldowns to prevent absolute insanity (of course this can be turned off) and uses the games brain to decide if certain things can happen.
+
+Items are generated from your custom game, so if you have mods with tradeable items, those items will be available in your purchase list.
+
 ## Allow viewers to purchase items/events?
 This is completely optional and off by default. Turning this on will allow users to purchase items and events using the commands.
 
