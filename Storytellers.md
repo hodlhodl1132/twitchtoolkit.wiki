@@ -29,7 +29,7 @@ This is on by default and uses the biggest text in rimworld to show the vote inf
 
 ## Storyteller Packs
 
-Storyteller packs are the new way of choosing what kind of votes you would like to have. They each have their own settings that can be manipulated in the Storyteller settings.
+Storyteller packs are the new way of choosing what kind of votes you would like to have. They each have their own settings that can be manipulated in the Storyteller settings.They work alongside the vanilla storytellers are can be activated by itself. In your storyteller options you can choose a vanilla storyteller or to only use storyteller packs.
 
 ### Tory Talker
 Tory Talker is a remake of the classic Twitch Stories vote choosing method. It is not quite the same because instead of going off a difficulty setting, it uses a weights system based on what has happened in a voting period.
