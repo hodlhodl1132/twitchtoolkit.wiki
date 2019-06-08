@@ -1,4 +1,10 @@
-Welcome to the twitchtookit wiki! This is now created purely for the BETA toolkit.
+Welcome to the twitchtookit wiki. There are two versions of the toolkit currently avaiable.
+
+### [TwitchToolkit](https://steamcommunity.com/sharedfiles/filedetails/?id=1718525787)
+Available only in english
+
+### [Original Version](https://steamcommunity.com/sharedfiles/filedetails/?id=1669459797)
+Available in english/german
 
 ## Discord
 Join our discord server [Discord](https://discord.gg/qrtg224).
