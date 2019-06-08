@@ -8,3 +8,6 @@ This setting turned on makes it so there is a limit to the events by Karma type.
 
 ## Limit the times individual events can be used?
 This setting works the exact same way as the previous method, however it limits events to their individual caps in the [Event Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Events).
+
+## Help [item/event] is on Cooldown
+There a few different reasons something may be on cooldown. The first one to check is the amount of times that specific event is allowed per cooldown period. In the event editor, search for the event settings in question. You will be able to set the limit of that event per cooldown period. The cooldown period can only be changed in the Toolkit's Settings -> Cooldowns.
