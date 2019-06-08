@@ -32,8 +32,8 @@ Items are generated from your custom game, so if you have mods with tradeable it
 https://twitchtoolkit.github.io/item-list/
 http://bit.ly/toolkitdeutschliste
 
-## Steam Workshop
-https://steamcommunity.com/sharedfiles/filedetails/?id=1669459797
+## Patches / Add - Ons
+[Steam Collection](https://steamcommunity.com/workshop/filedetails/?id=1720031261)
 
 ## Discord
 Join our discord server [Discord](https://discord.gg/qrtg224).
