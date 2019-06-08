@@ -1,19 +1,15 @@
 Welcome to the twitchtookit wiki! This is now created purely for the BETA toolkit.
 
-# Discord
+## Discord
 Join our discord server [Discord](https://discord.gg/qrtg224).
 
-# Setup
+## Setup
 Make sure you are on the latest version of [Toolkit BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=1718525787), which is only available on Steam.
 
 Once you have installed the new version of the mod, you will need to immediately setup your [Chat Settings](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Chat-Settings).
 
-# Troubleshooting / Common Issues
+## Troubleshooting / Common Issues
 Before asking in the discord channel, please check the [Troubleshooting Page](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Troubleshooting-Beta-2.0) for common issues/fixes.
-
-## Main Features
-
-TwitchToolkit adds two big features including the storytelling voting and coin store, both work standalone of each other.
 
 ## Storyteller Voting
 
