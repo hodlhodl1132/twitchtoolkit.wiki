@@ -6,7 +6,5 @@ Your game will keep a log of each purchase that happens. It uses this log to det
 ## Limit the amount of events by type?
 This setting turned on makes it so there is a limit to the events by Karma type. You can set the Karma type of each event in the [Event Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Events). Everytime a purchase is the made, the karma type of that purchase is logged. If the log has reached the limit of that karma type, the next purchase of that type will be rejected until the oldest purchase is removed from the log.
 
-For example, you can set it so 
-
 ## Limit the times individual events can be used?
 This setting works the exact same way as the previous method, however it limits events to their individual caps in the [Event Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Events).
