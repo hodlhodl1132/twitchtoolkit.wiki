@@ -3,6 +3,8 @@ Items are the items in-game that viewers can purchase. The mod attempts to pull 
 For each item you can change the the amount of coins it costs the viewer to purchase a single quantity of that item or you can use the "Disable" button to prevent the purchase of that item at all.
 
 # Custom Item List
+You will want to share any updates to pricing you make with your viewers. Also, if you have any custom items or use TwitchToolkit extensions that add more events you will want to have a different list than the public default. This setting box is where you paste the link that will be shown to viewers who use the !modinfo or !purchaselist command.
+
 Your item list by default, is updated every time you make any changes to the item list. It is stored in your save data folder, in a folder call StoreItems.json.
 
 You can watch the [video tutorial](https://www.youtube.com/watch?v=Ih59NDQPNlU&t=1s) or use the instructions here.
