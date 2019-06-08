@@ -6,9 +6,6 @@ Available only in english, everything on this wiki is for this version.
 ### [Original Version](https://steamcommunity.com/sharedfiles/filedetails/?id=1669459797)
 Available in english/german. No support available.
 
-## Discord
-Join our discord server [Discord](https://discord.gg/qrtg224).
-
 ## Setup
 Make sure you are on the latest version of [Toolkit BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=1718525787), which is only available on Steam.
 
@@ -37,6 +34,9 @@ http://bit.ly/toolkitdeutschliste
 
 ## Steam Workshop
 https://steamcommunity.com/sharedfiles/filedetails/?id=1669459797
+
+## Discord
+Join our discord server [Discord](https://discord.gg/qrtg224).
 
 ## Patreon
 Support me on [Patreon](https://www.patreon.com/hodlmods)
