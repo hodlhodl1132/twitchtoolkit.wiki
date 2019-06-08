@@ -6,3 +6,15 @@ Should your viewers start earning coins toward their balance every set interval.
 
 ## Link to Custom Pricing Sheet
 [Custom Item List](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Items#custom-item-list)
+
+## Items Edit
+List of purchasable items, where you can edit costs, enable/disable, and search.
+
+## Events Edit
+List of purchasable events, where you can edit costs and other settings.
+
+## Feedback Messages
+To help fight spam you may wish to suppress chat feedback messages for successful purchases. Error messages and help messages will still appear for viewers.
+
+## Include items that shouldn't be included
+Will allow you to buy "buildings" or items that wouldn't otherwise make sense to put in a drop pod.
