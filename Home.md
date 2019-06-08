@@ -14,6 +14,11 @@ Once you have installed the new version of the mod, you will need to immediately
 ## Troubleshooting / Common Issues
 Before asking in the discord channel, please check the [Troubleshooting Page](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Troubleshooting-Beta-2.0) for common issues/fixes.
 
+## Features
+
+### [Storyteller Packs](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Storytellers#storyteller-packs)
+Create voting experiences along-side vanilla storytellers.
+
 ## Storyteller Voting
 
 Choose from a set of Storyteller Packs to create a unique voting experience. These packs choose things to happen in game in unique ways. They also each have settings to toy with to make it to your liking.
