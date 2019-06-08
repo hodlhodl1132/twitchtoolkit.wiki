@@ -19,6 +19,9 @@ Before asking in the discord channel, please check the [Troubleshooting Page](ht
 ### [Storyteller Packs](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Storytellers#storyteller-packs)
 Create voting experiences along-side vanilla storytellers.
 
+### [Coin Store](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Store#coin-store)
+Reward viewers coins for watching that can be spent on items/events.
+
 ## Public pricing lists
 https://twitchtoolkit.github.io/item-list/
 http://bit.ly/toolkitdeutschliste
