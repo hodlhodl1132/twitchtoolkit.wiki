@@ -1,7 +1,3 @@
-The store settings has a only a few settings. 
-
-At the top of the settings is a button for "Update Price Spreadsheet" and is for supporting users who still wish to use the old spreadsheet pricelist method. **This is no longer supported**.
-
 ## Allow viewers to purchase items/events?
 This is completely optional and off by default. Turning this on will allow users to purchase items and events using the commands.
 
