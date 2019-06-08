@@ -1,1 +1,0 @@
-These settings are meant to allow you to integrate currencies between streamlabs and streamelements. This features are not currently supported but will be in the near future.
