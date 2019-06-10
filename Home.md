@@ -24,7 +24,10 @@ Reward viewers coins for watching that can be spent on items/events.
 
 ## Public pricing lists
 https://twitchtoolkit.github.io/item-list/
+
 http://bit.ly/toolkitdeutschliste
+
+[Make your own list](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Items#custom-item-list)
 
 ## Patches / Add - Ons
 [Steam Collection](https://steamcommunity.com/workshop/filedetails/?id=1720031261)
