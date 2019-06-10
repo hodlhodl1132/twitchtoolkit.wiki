@@ -1,3 +1,5 @@
+# Latest update added an installation setup under chat settings. Some of the info on this page is out of date
+
 This is where you will configure your connection to Twitch's chatrooms. Make sure to follow the directions below carefully.
 
 ## Twitch Channel
