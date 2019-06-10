@@ -1,5 +1,3 @@
-**This guide is written for Beta 2.0 Release**
-
 This guide will give you a general idea of the different ways you can manipulate the game. To get a full list of publicly available items/events visit [Example Item List](https://twitchtoolkit.github.io/item-list/).
 
 **!bal** - check your coin balance
