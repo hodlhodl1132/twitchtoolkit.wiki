@@ -4,7 +4,7 @@ Try a command like !modinfo, if you get a response it's likely you have the Stor
 If the first command doesn't work, troubleshoot your connection at bottom of this page.
 
 # Event didn't work / Vote didn't work
-Sometimes events don't happen due to an unforeseen problem. Please try to gather as much context as possible about what happened and report it as a bug in the discord https://discord.gg/qrtg224 . If you are able to, please provide any errors from debug log.
+Sometimes events don't happen due to an unforeseen problem. Please try to gather as much context as possible about what happened and report it as a bug https://github.com/hodldeeznuts/twitchtoolkit/issues . If you are able to, please provide any errors from debug log.
 
 # Votes Not Working
 * Make sure you are using one of the Mods Storytellers to enable voting. This can be done in the main game options (escape key) under storyteller options.
