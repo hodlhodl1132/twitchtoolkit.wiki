@@ -53,6 +53,9 @@ Use the Chat Setup in ToolkitSettings -> Chat, to be walked through how to corre
 
 When connecting you will see a window that gives you the output of the connection. If you see Invalid Nick or Invalid Oauth, double check your chat settings. You may need to re-generate your [oauth key](https://twitchapps.com/tmi/).
 
+# Coins are not being reward to Viewers / Viewers cannot purchase anything
+You may using the Toolkit - Delegates patch and you probably didn't read the description, so go do that.
+
 # Something Still Not Working?
 Join the #help text channel in my discord to get some extended help.
 
