@@ -1,3 +1,10 @@
+Before you start troubleshooting, make sure you have gone through the chat setup at least once.
+
+# New Connection or Connect isn't working
+If you are on the main menu this will not work. This is a known issue.
+
+You may be using a storyteller that doesn't exist anymore. Go to main game options, storyteller settings, and switch to one that does exist. Then tried clicking the connect button again and it should work.
+
 # Commands Not Working
 Try a command like !modinfo, if you get a response it's likely you have the Store turned off or Coin rewards. Toggle both of these in Twitch Toolkit Settings, in the Store tab.
 
@@ -7,11 +14,9 @@ If the first command doesn't work, troubleshoot your connection at bottom of thi
 Sometimes events don't happen due to an unforeseen problem. Please try to gather as much context as possible about what happened and report it as a bug https://github.com/hodldeeznuts/twitchtoolkit/issues . If you are able to, please provide any errors from debug log.
 
 # Votes Not Working
-* Make sure you are using one of the Mods Storytellers to enable voting. This can be done in the main game options (escape key) under storyteller options.
+Make sure you have at least one StorytellerPack enabled in storyteller settings. Then within that StorytellerPack's settings, also check the average days between events setting.
 
-If you have just started a new game you may need to wait up to 20 ingame days to receive your first vote. Currently Tory Talker and Hodlbot are the fastest starting storytellers.
-
-**Since the old storytellers will be going away in their current form, please read up on [Storyteller Packs](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Storytellers#storyteller-packs).**
+Learn more about [Storyteller Packs](https://github.com/hodldeeznuts/twitchtoolkit/wiki/Storytellers#storyteller-packs).
 
 **Are normal commands working?**
 Try a command like !modinfo, do you get a response? If not you need to go to Connection section below.
