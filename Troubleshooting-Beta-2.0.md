@@ -24,6 +24,13 @@ Try a command like !modinfo, do you get a response? If not your connection is wr
 # Votes are being counted wrong
 You probably have subscribers's votes being counted twice. This can be changed in Toolkit Settings -> Viewers if you would like.
 
+# Items / Events Cannot Be Purchased
+Try using a command in your chat like "!lookup item a". Do you get any results? If not you may need to reset your items to default.
+
+Another way to test this is "!lookup event p". Same thing, if you get no results reset events to default.
+
+If it still not working, join the discord help section.
+
 # My Store List isn't Updating / No items or Events
 As of Beta 2.0, your list of events and items are automatically updated the first time you open the edit menu for these. The two files can be founded by going to your main game options (press escape) and pressing open save data folder. All Twitch Toolkit files are stored in it's folder. Within the folder there are two files with your store info, StoreItems.json & StoreIncidents.Json. These replace files from earlier versions, you may delete any unused files.
 
