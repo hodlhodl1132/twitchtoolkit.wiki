@@ -69,3 +69,12 @@ _Moderators cannot give coins to themselves_
 **!giftcoins** - Syntax: !giftcoins @username 100 - give another viewer your coins
 
 **!toolkitcmds** - shows all available commands to the user, this does not translate by default so it can be universally recognized.
+
+# Command Builder
+
+## Tags
+
+* {username}
+* {balance}
+* {karma}
+* {purchaselist}
