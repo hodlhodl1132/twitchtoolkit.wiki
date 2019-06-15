@@ -8,8 +8,8 @@ Events have cooldowns to prevent absolute insanity (of course this can be turned
 
 Items are generated from your custom game, so if you have mods with tradeable items, those items will be available in your purchase list.
 
-## Allow viewers to purchase items/events?
-This is completely optional and off by default. Turning this on will allow users to purchase items and events using the commands.
+## How to disable buying items / events?
+!buy is a command that can be turned on/off in the Commands Menu.
 
 ## Reward viewers set coin amount per interval?
 Should your viewers start earning coins toward their balance every set interval. You can update the amount of coins or how long the interval is in the [Coin Settings](https://github.com/hodldeeznuts/twitchtookit/wiki/Coins).
