@@ -74,7 +74,14 @@ _Moderators cannot give coins to themselves_
 
 ## Tags
 
-* {username}
-* {balance}
-* {karma}
-* {purchaselist}
+* {username} Viewer's username
+* {balance} Viewer's coin balance
+* {karma} Viewer's karma level
+* {purchaselist} Link to purchase list
+* {coin-reward} Coins rewarded per Interval
+
+If you would like a specific tag, just request it in discord.
+
+You are also able to use logic to create new types of commands. Here is an example of a command that tells you how many coins you get per coin round.
+
+`@{username} You earn a total of of [return( tostring({coin-reward} * ({karma} / 100 ) ) )] coins per coin round.`
